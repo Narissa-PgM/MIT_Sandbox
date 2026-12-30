@@ -126,3 +126,6 @@ Last run: December 30, 2026.
 - 1.5. Forecast back-test, three cases, model cards, project costs, executive brief, sample data and dictionary.
 
 - The brief (December 30, 2026): index.html#brief shows the job in thirteen lines, each with Act now, Watch, On target or Not tracked. The Ask button first lists what needs attention and what is due next.
+
+## Copyright and license
+© 2026 Narissara Khomkhai. All rights reserved. See LICENSE.txt: you may read and print it to assess the application; reuse needs written permission.
