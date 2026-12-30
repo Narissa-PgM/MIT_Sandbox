@@ -18,7 +18,7 @@ By Narissara Khomkhai, for Executive Director, MIT Sandbox Innovation Fund Progr
 
 ## Pages
 
-Home, Education, Governance, Fundraising, Community, Money, Team, First year, Dashboard, KPIs, Reports, Student page, Job description, MIT’s plans, Portfolio, Operating model, Forecasts, Decisions, Automation.
+Home, Education, Governance, Fundraising, Community, Money, Team, First year, Dashboard, KPIs, Reports, Student page, Job description, MIT’s plans, Portfolio, RACI and escalation, Forecasts, Decisions, Automation.
 
 ## Above and beyond the job description
 
