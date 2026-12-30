@@ -8,7 +8,7 @@ By Narissara Khomkhai, for Executive Director, MIT Sandbox Innovation Fund Progr
 
 | File | What it is |
 |---|---|
-| index.html | The work sample: 19 pages. Open it in a browser. Start with "Start here" |
+| index.html | The work sample: 20 pages. Open it in a browser. Start with "Start here" |
 | career-profile.html | Career profile, matched to the job description |
 | MIT_Sandbox_Executive_brief.pdf | Two pages: decisions, measures, risks, goals and three cases |
 | MIT_Sandbox_Report_samples.pdf | 10 report samples, one page each |
@@ -18,7 +18,7 @@ By Narissara Khomkhai, for Executive Director, MIT Sandbox Innovation Fund Progr
 
 ## Pages
 
-Home, Education, Governance, Fundraising, Community, Money, Team, First year, Dashboard, KPIs, Reports, Student page, Job description, MIT’s plans, Portfolio, RACI and escalation, Forecasts, Decisions, Automation.
+Home, The brief, Education, Governance, Fundraising, Community, Money, Team, First year, Dashboard, KPIs, Reports, Student page, Job description, MIT’s plans, Portfolio, RACI and escalation, Forecasts, Decisions, Automation.
 
 ## Above and beyond the job description
 
@@ -124,3 +124,5 @@ Last run: December 30, 2026.
 - 1.7. Above-and-beyond group, peer comparison, tab icon and page titles. Career profile greys darkened for contrast.
 - 1.6. Numbers table under every chart, darker mid-blue for contrast, named sliders, focus returns when the helper closes.
 - 1.5. Forecast back-test, three cases, model cards, project costs, executive brief, sample data and dictionary.
+
+- The brief (December 30, 2026): index.html#brief shows the job in thirteen lines, each with Act now, Watch, On target or Not tracked. The Ask button first lists what needs attention and what is due next.
