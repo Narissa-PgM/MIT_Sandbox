@@ -8,7 +8,7 @@ By Narissara Khomkhai, for Executive Director, MIT Sandbox Innovation Fund Progr
 
 | File | What it is |
 |---|---|
-| index.html | The work sample: 20 pages. Open it in a browser. Start with "Start here" |
+| index.html | The work sample: 21 pages. Open it in a browser. Start with "Start here" |
 | career-profile.html | Career profile, matched to the job description |
 | MIT_Sandbox_Executive_brief.pdf | Two pages: decisions, measures, risks, goals and three cases |
 | MIT_Sandbox_Report_samples.pdf | 10 report samples, one page each |
@@ -18,7 +18,7 @@ By Narissara Khomkhai, for Executive Director, MIT Sandbox Innovation Fund Progr
 
 ## Pages
 
-Home, The brief, Education, Governance, Fundraising, Community, Money, Team, First year, Dashboard, KPIs, Reports, Student page, Job description, MIT’s plans, Portfolio, RACI and escalation, Forecasts, Decisions, Automation.
+Home, The brief, Education, Governance, Fundraising, Community, Money, Team, First year, Dashboard, KPIs, Reports, Student page, Job description, MIT’s plans, Portfolio, RACI and escalation, Forecasts, Decisions, Automation, Connected tools.
 
 ## Above and beyond the job description
 
@@ -32,6 +32,7 @@ The posting does not ask for these pages. They show other skills I can bring.
 | Forecasts | Odds, three cases and a check of each forecast | Analytics and careful use of AI |
 | Decisions | Six hard situations, with options and the words I would use | Judgment and diplomacy |
 | Automation | Routine work a tool prepares and a person approves | Process improvement |
+| Connected tools | How Jira, Asana, Monday.com, Trello and Slack would link to agents, with a person approving | Systems integration and AI agents |
 
 ## Where each duty is shown
 
@@ -99,7 +100,7 @@ Three simple models run in the page: gift odds, spring demand, early warning. Ea
 
 Last run: December 30, 2026.
 
-- 107 tool tests pass. They cover totals, routing rules, sliders, forecasts, cases, costs, the index, the question helper and the data export.
+- 121 tool tests pass. They cover totals, routing rules, sliders, forecasts, cases, costs, the index, the question helper and the data export.
 - All pages load with no script errors at 320, 360, 390, 768, 1024 and 1280 pixels wide, with nothing cut off.
 - The report PDF has 10 pages and the brief has 2.
 - Every chart has a numbers table under it, built from the chart itself.
@@ -126,6 +127,8 @@ Last run: December 30, 2026.
 - 1.5. Forecast back-test, three cases, model cards, project costs, executive brief, sample data and dictionary.
 
 - The brief (December 30, 2026): index.html#brief shows the job in thirteen lines, each with Act now, Watch, On target or Not tracked. The Ask button first lists what needs attention and what is due next.
+- Connected tools (December 30, 2026): index.html#tools simulates how Jira, Asana, Monday.com, Trello and Slack would link to the four automations through a built-in rule, an API or MCP. No outside service is called. Product facts were read from each company’s own pages that day.
+- Fixed: links inside text showed a tan mark behind them. They are plain links again.
 
 ## Copyright and license
 © 2026 Narissara Khomkhai. All rights reserved. See LICENSE.txt: you may read and print it to assess the application; reuse needs written permission.
