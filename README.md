@@ -8,7 +8,7 @@ By Narissara Khomkhai, for Executive Director, MIT Sandbox Innovation Fund Progr
 
 | File | What it is |
 |---|---|
-| index.html | The work sample: 21 pages. Open it in a browser. Start with "Start here" |
+| index.html | The work sample: 23 pages. Open it in a browser. Start with "Start here" |
 | career-profile.html | Career profile, matched to the job description |
 | MIT_Sandbox_Executive_brief.pdf | Two pages: decisions, measures, risks, goals and three cases |
 | MIT_Sandbox_Report_samples.pdf | 10 report samples, one page each |
@@ -18,7 +18,7 @@ By Narissara Khomkhai, for Executive Director, MIT Sandbox Innovation Fund Progr
 
 ## Pages
 
-Home, The brief, Education, Governance, Fundraising, Community, Money, Team, First year, Dashboard, KPIs, Reports, Student page, Job description, MIT’s plans, Portfolio, RACI and escalation, Forecasts, Decisions, Automation, Connected tools.
+Home, The brief, How it works, Education, Governance, Fundraising, Community, Money, Team, First year, Dashboard, KPIs, Reports, Student page, Job description, Agent desk, MIT’s plans, Portfolio, RACI and escalation, Forecasts, Decisions, Automation, Connected tools.
 
 ## Above and beyond the job description
 
@@ -26,6 +26,7 @@ The posting does not ask for these pages. They show other skills I can bring.
 
 | Page | What it is | Skill |
 |---|---|---|
+| Agent desk | Give it a goal. It plans, uses tools, checks itself and stops for your yes | Agentic AI, with limits that can be tested |
 | MIT’s plans | What MIT published in 2026, and what it means for Sandbox | Research and synthesis |
 | Portfolio | 15 programs and projects, ranked against staff time and cost | Portfolio management |
 | Operating model | Who does what, and when a problem goes up | Organization design |
@@ -98,7 +99,7 @@ Three simple models run in the page: gift odds, spring demand, early warning. Ea
 
 ## Checks run
 
-Last run: December 30, 2026.
+Last run: December 31, 2026.
 
 - 121 tool tests pass. They cover totals, routing rules, sliders, forecasts, cases, costs, the index, the question helper and the data export.
 - All pages load with no script errors at 320, 360, 390, 768, 1024 and 1280 pixels wide, with nothing cut off.
@@ -108,6 +109,7 @@ Last run: December 30, 2026.
 - Keyboard use was tested with real key presses: skip link, focus rings, popups, sliders, the question helper and the numbers tables.
 - Both pages pass the contrast and keyboard checks. 18 outside links were opened in a browser on December 30, 2026. The MIT committee PDF link was not reopened.
 - Not tested: Safari and Firefox, and a screen reader.
+- The Agent desk runs 32 self-tests, all passed: each job after a yes, after a no, with look-only, with a tool that fails once, with a tool that stays broken, and after undo. It also refuses requests that belong to a person.
 
 ## What is my judgment, not fact
 
@@ -115,8 +117,18 @@ Last run: December 30, 2026.
 - Closing chances, staff days, project costs and option scores are my estimates.
 - The staff-day rate is the invented staff budget divided by six people and 230 days.
 
+## December 31, 2026: today's date, and how it works
+
+- The sample runs on **today's date** in Boston. The countdown, the due dates and the three decisions move with it. Dates MIT published do not move: applications open January 4 and close January 14.
+- The sample records last to **February 19, 2027**. After that the banner says "Sample day" until a new term is added.
+- To see another day, add `?on=2027-01-15` to the address.
+- *How it works* shows six ways in, three layers and three uses in one moving picture. Every card opens its page.
+- The due list no longer shows the same decision twice.
+- The two PDFs keep the date they were printed.
+
 ## Version notes
 
+- December 31, 2026. Agent desk added: an agent does four jobs from start to finish inside the page, changes its plan when the facts change, checks its own drafts and stops for a yes. It follows written rules and calls no AI service.
 - 1.0. First sample: dashboard, four program areas, team, reports.
 - 1.1. Portfolio, MIT's 2026 plans, KPIs, fundraising pipeline, four more reports, guided tour.
 - 1.2. Forecasts, Decisions, job-description coverage, a picture on every page.

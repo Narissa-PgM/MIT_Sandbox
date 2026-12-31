@@ -1,6 +1,6 @@
 # Data dictionary
 
-File: `sandbox-teams-invented.csv`. 360 teams and 779 students, fall 2026 cohort. **Every row is invented.** It is not MIT data. Data as of December 29, 2026.
+File: `sandbox-teams-invented.csv`. 360 teams and 779 students, fall 2026 cohort. **Every row is invented.** It is not MIT data. Data as of December 31, 2026.
 
 Every page, report, forecast and PDF in this sample reads from this one cohort.
 
@@ -36,7 +36,7 @@ A measure with nothing to count shows "not tracked", never zero.
 | Teams that say they learned | 316 of 360 teams scored themselves higher in December than in September. A team that stops can still have learned. | 85% | 70% | Executive Director | 88% |
 | Funding answers sent within 10 working days | 176 of 200 fall answers. | 85% | 75% | Program Manager | 88% |
 | Conflict of interest forms on file | 82 of 86 mentors and Funding Board members. | 100% | 85% | Executive Director | 95% |
-| Money raised against the plan to date | $1.48M received by today, against $1.6M planned. | 100% | 80% | Executive Director | 93% |
+| Money raised against the plan to date | $1.48M received, against $1.6M planned by December 31. | 100% | 80% | Executive Director | 93% |
 | Donor reports sent on time | 18 of 20 reports due this year. | 90% | 75% | Director of External Engagements | 90% |
 | Advanced teams with two mentors | 60 of 90 advanced teams. Two mentors each is the published practice. | 100% | 75% | Executive Director | 67% |
 | Reimbursements paid within two weeks | 336 of 400 fall claims. Two weeks is the published time. | 90% | 75% | Financial Assistant | 84% |
