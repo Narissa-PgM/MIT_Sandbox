@@ -128,6 +128,7 @@ Last run: December 31, 2026.
 
 ## Version notes
 
+- January 1, 2027. Links now work in a preview panel as well as on the website, and every popup on the career profile opens at its top.
 - December 31, 2026. Charts redrawn so that no picture says more or less than its number: mentor places and budget lines are drawn to one full scale, counts are one square each, and the money strips are as wide as their amounts.
 - December 31, 2026. Agent desk added: an agent does four jobs from start to finish inside the page, changes its plan when the facts change, checks its own drafts and stops for a yes. It follows written rules and calls no AI service.
 - 1.0. First sample: dashboard, four program areas, team, reports.
